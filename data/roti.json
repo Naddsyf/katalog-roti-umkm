@@ -1,0 +1,114 @@
+[
+  {
+    "id": "roti-1",
+    "nama": "Roti Tawar Kasur (Dasaran Roti Bakar)",
+    "kategori": "Roti",
+    "harga": 5000,
+    "deskripsi": "Roti tawar kasur empuk khas roti bakar. Siap dibakar dengan selai favorit.",
+    "gambar": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&q=80"
+  },
+  {
+    "id": "selai-1",
+    "nama": "Selai Stroberi",
+    "kategori": "Selai",
+    "harga": 3000,
+    "deskripsi": "Selai rasa stroberi manis asam segar.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-2",
+    "nama": "Selai Bluberi",
+    "kategori": "Selai",
+    "harga": 3000,
+    "deskripsi": "Selai bluberi manis dan wangi.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-3",
+    "nama": "Selai Melon",
+    "kategori": "Selai",
+    "harga": 3000,
+    "deskripsi": "Selai aroma melon yang khas.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-4",
+    "nama": "Selai Nanas",
+    "kategori": "Selai",
+    "harga": 3000,
+    "deskripsi": "Selai nanas manis segar.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-5",
+    "nama": "Selai Greentea / Matcha",
+    "kategori": "Selai",
+    "harga": 4000,
+    "deskripsi": "Selai greentea creamy kekinian.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-6",
+    "nama": "Selai Tiramisu",
+    "kategori": "Selai",
+    "harga": 4000,
+    "deskripsi": "Selai rasa tiramisu lezat.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-7",
+    "nama": "Selai Chocomaltine",
+    "kategori": "Selai",
+    "harga": 5000,
+    "deskripsi": "Selai coklat dengan sensasi crunchy yang nagih.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-8",
+    "nama": "Selai Kacang",
+    "kategori": "Selai",
+    "harga": 4000,
+    "deskripsi": "Selai kacang gurih manis.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-9",
+    "nama": "Selai Coklat",
+    "kategori": "Selai",
+    "harga": 3500,
+    "deskripsi": "Selai coklat lumer favorit semua orang.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-10",
+    "nama": "Topping Meses Coklat",
+    "kategori": "Selai",
+    "harga": 3000,
+    "deskripsi": "Meses coklat melimpah.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-11",
+    "nama": "Selai Vanilla",
+    "kategori": "Selai",
+    "harga": 3500,
+    "deskripsi": "Selai rasa vanilla harum dan manis.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "selai-12",
+    "nama": "Selai Durian",
+    "kategori": "Selai",
+    "harga": 4500,
+    "deskripsi": "Selai rasa durian khas dan legit.",
+    "gambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80"
+  },
+  {
+    "id": "kemasan-1",
+    "nama": "Kardus Packing Tambahan",
+    "kategori": "Kemasan",
+    "harga": 2000,
+    "deskripsi": "Kardus tebal agar pesanan roti & selai aman dan tidak penyet.",
+    "gambar": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=500&q=80"
+  }
+]
